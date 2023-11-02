@@ -1,0 +1,1 @@
+For all the FAQs go [here](https://www.thesgc.org/sgc-open-chemistry-networks/faq).
