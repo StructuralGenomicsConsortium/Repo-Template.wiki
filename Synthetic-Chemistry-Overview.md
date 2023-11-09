@@ -1,0 +1,1 @@
+The initial molecule was suggested by Mat [here](https://github.com/StructuralGenomicsConsortium/Repo-Template/issues/1) but it was decided that this was a bad idea.
